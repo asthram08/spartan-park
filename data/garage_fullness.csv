@@ -647,3 +647,7 @@ collected_at_utc,page_updated,garage,fullness_pct,raw_text
 2026-11-28T12:18:55Z,"11/28/2026, 4:13:22 AM",West Garage,0,0 %
 2026-11-28T12:18:55Z,"11/28/2026, 4:13:22 AM",South Garage,0,0 %
 2026-11-28T12:18:55Z,"11/28/2026, 4:13:22 AM",South Campus Garage,0,0 %
+2026-11-28T20:18:17Z,"11/28/2026, 12:13:24 PM",North Garage,1,1 %
+2026-11-28T20:18:17Z,"11/28/2026, 12:13:24 PM",West Garage,3,3 %
+2026-11-28T20:18:17Z,"11/28/2026, 12:13:24 PM",South Garage,3,3 %
+2026-11-28T20:18:17Z,"11/28/2026, 12:13:24 PM",South Campus Garage,0,0 %
